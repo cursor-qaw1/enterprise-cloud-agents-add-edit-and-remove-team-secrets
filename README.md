@@ -19,6 +19,20 @@ The repository currently contains documentation only. Add implementation notes,
 setup instructions, and test commands here as code and supporting assets are
 introduced.
 
+## Development setup
+
+No runtime dependencies are required for the current documentation-only
+repository.
+
+To verify the development environment, confirm that the README is present:
+
+```sh
+test -f README.md
+```
+
+There are currently no application processes to start. Add the relevant install
+and run commands here when implementation code is introduced.
+
 ## Contributing
 
 When making changes, keep this README aligned with the current behavior of the
