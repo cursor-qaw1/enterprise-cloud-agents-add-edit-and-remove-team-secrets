@@ -13,11 +13,10 @@ flow includes:
 - Editing existing team secret metadata or values.
 - Removing team secrets that are no longer needed.
 
-## Repository status
+## Usage
 
-The repository currently contains documentation only. Add implementation notes,
-setup instructions, and test commands here as code and supporting assets are
-introduced.
+Open `index.html` in a browser to view the main page. The page includes a test
+button that logs `How's it going?` to the browser console when clicked.
 
 ## Contributing
 
